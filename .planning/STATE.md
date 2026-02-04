@@ -5,33 +5,33 @@
 See: .planning/PROJECT.md (updated 2026-02-03)
 
 **Core value:** Visitors find trustworthy casino bonus information and click through affiliate links
-**Current focus:** Phase 2 Content System - Schema extensions
+**Current focus:** Phase 2 Content System - Complete
 
 ## Current Position
 
-Phase: 2 of 5 (Content System)
-Plan: 1 of 2 (in phase) | 4 of 11 (total)
-Status: In progress
-Last activity: 2026-02-04 -- Completed 02-01-PLAN.md (paymentMethods schema)
+Phase: 2 of 5 (Content System) - COMPLETE
+Plan: 2 of 2 (in phase) | 5 of 11 (total)
+Status: Phase complete
+Last activity: 2026-02-04 -- Completed 02-02-PLAN.md (casino data population)
 
-Progress: [████░░░░░░░] 36% (4/11 plans)
+Progress: [█████░░░░░░] 45% (5/11 plans)
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 4
-- Average duration: ~4 min
-- Total execution time: ~14 min
+- Total plans completed: 5
+- Average duration: ~3 min
+- Total execution time: ~16 min
 
 **By Phase:**
 
 | Phase | Plans Done | Plans Total | Avg/Plan |
 |-------|-----------|-------------|----------|
 | 01-foundation-compliance | 3 | 3 | ~4 min |
-| 02-content-system | 1 | 2 | ~2 min |
+| 02-content-system | 2 | 2 | ~2 min |
 
 **Recent Trend:**
-- Last 5 plans: 01-01 (4 min), 01-02 (5 min), 01-03 (5 min), 02-01 (2 min)
+- Last 5 plans: 01-02 (5 min), 01-03 (5 min), 02-01 (2 min), 02-02 (2 min)
 - Trend: Fast execution
 
 *Updated after each plan completion*
@@ -56,6 +56,8 @@ Recent decisions affecting current work:
 - [01-03] z.coerce.date() used for date fields since JSON has strings not Date objects
 - [02-01] PAYMENT_METHODS const with 13 values is the single source of truth for allowed payment methods
 - [02-01] paymentMethods requires min(1) - every casino must have at least one payment method
+- [02-02] Used Gibraltar jurisdiction for Wynn to add variety beyond Malta
+- [02-02] Added no-deposit bonus type (bellagio-no-deposit) to demonstrate schema flexibility
 
 ### Pending Todos
 
@@ -63,12 +65,12 @@ None yet.
 
 ### Blockers/Concerns
 
-- Open questions from research (non-blocking for Phase 1): jurisdiction scope, which 5-10 casinos to launch with, affiliate network selection, content freshness cadence. These feed into Phase 2 casino selection.
+None - Phase 2 content system complete. Ready for Phase 3.
 
 ## Session Continuity
 
-Last session: 2026-02-04T23:23:00Z
-Stopped at: Completed 02-01-PLAN.md. Payment methods schema added.
+Last session: 2026-02-04T21:26:00Z
+Stopped at: Completed 02-02-PLAN.md. Casino data population complete.
 Resume file: None
 
 ## Phase 1 Completion Summary
@@ -81,7 +83,16 @@ All Phase 1 success criteria met:
 5. Terms of Use and Privacy Policy pages
 6. JSON content management with Zod validation
 
-## Phase 2 Progress
+## Phase 2 Completion Summary
 
-- [x] 02-01: Payment methods schema (PAYMENT_METHODS const, paymentMethods field)
-- [ ] 02-02: Additional casino data population
+All Phase 2 success criteria met:
+1. PAYMENT_METHODS const with 13 allowed values
+2. paymentMethods field on casino schema with min(1) validation
+3. 5 casinos populated: bellagio, caesars-palace, mgm-grand, venetian, wynn-las-vegas
+4. 6 bonuses populated with valid casinoId references
+5. Build passes with zero validation errors
+6. Data layer ready for Phase 3 review pages
+
+**Content counts:**
+- Casinos: 5 (all with paymentMethods populated)
+- Bonuses: 6 (5 welcome, 1 no-deposit)
