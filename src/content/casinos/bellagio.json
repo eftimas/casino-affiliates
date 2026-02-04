@@ -4,6 +4,7 @@
   "summary": "One of the most iconic casino brands, known for luxury and world-class gaming.",
   "licenseNumber": "NGCB-001234",
   "licenseJurisdiction": "Malta",
+  "paymentMethods": ["visa", "mastercard", "amex", "paypal", "skrill", "neteller", "bitcoin"],
   "affiliateUrl": "https://placeholder-affiliate.example.com/bellagio?ref=casinoreview",
   "affiliateNetworkId": "bellagio_main",
   "ageRestriction": "21+",

@@ -4,6 +4,7 @@
   "summary": "A legendary Las Vegas casino brand with extensive gaming options and premium service.",
   "licenseNumber": "NGCB-005678",
   "licenseJurisdiction": "Malta",
+  "paymentMethods": ["visa", "mastercard", "amex", "paypal", "bank-transfer", "apple-pay"],
   "affiliateUrl": "https://placeholder-affiliate.example.com/caesars?ref=casinoreview",
   "affiliateNetworkId": "caesars_main",
   "ageRestriction": "21+",
