@@ -99,39 +99,39 @@ Which phases cover which requirements. Updated during roadmap creation.
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| HOME-01 | TBD | Pending |
-| HOME-02 | TBD | Pending |
-| HOME-03 | TBD | Pending |
-| CASINO-01 | TBD | Pending |
-| CASINO-02 | TBD | Pending |
-| CASINO-03 | TBD | Pending |
-| CASINO-04 | TBD | Pending |
-| BONUS-01 | TBD | Pending |
-| BONUS-02 | TBD | Pending |
-| BONUS-03 | TBD | Pending |
-| BONUS-04 | TBD | Pending |
-| REVIEW-01 | TBD | Pending |
-| REVIEW-02 | TBD | Pending |
-| REVIEW-03 | TBD | Pending |
-| REVIEW-04 | TBD | Pending |
-| LEGAL-01 | TBD | Pending |
-| LEGAL-02 | TBD | Pending |
-| LEGAL-03 | TBD | Pending |
-| LEGAL-04 | TBD | Pending |
-| LEGAL-05 | TBD | Pending |
-| TECH-01 | TBD | Pending |
-| TECH-02 | TBD | Pending |
-| TECH-03 | TBD | Pending |
-| TECH-04 | TBD | Pending |
-| CONTENT-01 | TBD | Pending |
-| CONTENT-02 | TBD | Pending |
-| CONTENT-03 | TBD | Pending |
+| HOME-01 | Phase 4 - Homepage & Bonuses | Pending |
+| HOME-02 | Phase 4 - Homepage & Bonuses | Pending |
+| HOME-03 | Phase 4 - Homepage & Bonuses | Pending |
+| CASINO-01 | Phase 2 - Content System | Pending |
+| CASINO-02 | Phase 2 - Content System | Pending |
+| CASINO-03 | Phase 2 - Content System | Pending |
+| CASINO-04 | Phase 2 - Content System | Pending |
+| BONUS-01 | Phase 2 - Content System | Pending |
+| BONUS-02 | Phase 2 - Content System | Pending |
+| BONUS-03 | Phase 4 - Homepage & Bonuses | Pending |
+| BONUS-04 | Phase 2 - Content System | Pending |
+| REVIEW-01 | Phase 3 - Casino Reviews | Pending |
+| REVIEW-02 | Phase 3 - Casino Reviews | Pending |
+| REVIEW-03 | Phase 3 - Casino Reviews | Pending |
+| REVIEW-04 | Phase 3 - Casino Reviews | Pending |
+| LEGAL-01 | Phase 1 - Foundation & Compliance | Pending |
+| LEGAL-02 | Phase 1 - Foundation & Compliance | Pending |
+| LEGAL-03 | Phase 1 - Foundation & Compliance | Pending |
+| LEGAL-04 | Phase 1 - Foundation & Compliance | Pending |
+| LEGAL-05 | Phase 1 - Foundation & Compliance | Pending |
+| TECH-01 | Phase 1 - Foundation & Compliance | Pending |
+| TECH-02 | Phase 5 - SEO & Polish | Pending |
+| TECH-03 | Phase 5 - SEO & Polish | Pending |
+| TECH-04 | Phase 5 - SEO & Polish | Pending |
+| CONTENT-01 | Phase 1 - Foundation & Compliance | Pending |
+| CONTENT-02 | Phase 1 - Foundation & Compliance | Pending |
+| CONTENT-03 | Phase 1 - Foundation & Compliance | Pending |
 
 **Coverage:**
 - v1 requirements: 27 total
-- Mapped to phases: 0
-- Unmapped: 27
+- Mapped to phases: 27
+- Unmapped: 0
 
 ---
 *Requirements defined: 2026-02-03*
-*Last updated: 2026-02-03 after initial definition*
+*Last updated: 2026-02-04 after roadmap creation -- all 27 requirements mapped*
