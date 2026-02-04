@@ -13,7 +13,7 @@ This roadmap delivers a static casino affiliate website from zero to a fully fun
 Decimal phases appear between their surrounding integers in numeric order.
 
 - [x] **Phase 1: Foundation & Compliance** - Astro project scaffolding, base layout, legal/compliance pages, JSON content management infrastructure
-- [ ] **Phase 2: Content System** - Casino and bonus data structures with Zod-validated JSON collections
+- [x] **Phase 2: Content System** - Casino and bonus data structures with Zod-validated JSON collections
 - [ ] **Phase 3: Casino Reviews** - Individual casino review pages consuming content system data
 - [ ] **Phase 4: Homepage & Bonuses** - Homepage with featured casinos and bonuses comparison page
 - [ ] **Phase 5: SEO & Polish** - Meta tags, schema markup, sitemap, performance optimization
@@ -62,8 +62,8 @@ Plans:
 **Plans**: 2 plans
 
 Plans:
-- [ ] 02-01-PLAN.md -- Extend casino schema with paymentMethods enum, update existing casino JSONs, verify build
-- [ ] 02-02-PLAN.md -- Populate 3 new casinos and 4 new bonuses, build and verify complete data layer
+- [x] 02-01-PLAN.md -- Extend casino schema with paymentMethods enum, update existing casino JSONs, verify build
+- [x] 02-02-PLAN.md -- Populate 3 new casinos and 4 new bonuses, build and verify complete data layer
 
 ---
 
@@ -143,7 +143,7 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> 5
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Foundation & Compliance | 3/3 | Complete | 2026-02-04 |
-| 2. Content System | 0/2 | Planned | - |
+| 2. Content System | 2/2 | Complete | 2026-02-04 |
 | 3. Casino Reviews | 0/3 | Not started | - |
 | 4. Homepage & Bonuses | 0/3 | Not started | - |
 | 5. SEO & Polish | 0/3 | Not started | - |
