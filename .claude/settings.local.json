@@ -1,0 +1,40 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "WebSearch",
+      "WebFetch(domain:tapfiliate.com)",
+      "WebFetch(domain:www.casinotopsonline.com)",
+      "WebFetch(domain:www.bluehost.com)",
+      "WebFetch(domain:www.casino.org)",
+      "WebFetch(domain:gethugothemes.com)",
+      "WebFetch(domain:dohost.us)",
+      "WebFetch(domain:affnook.com)",
+      "WebFetch(domain:www.squarespace.com)",
+      "WebFetch(domain:www.searchenginemonkey.com)",
+      "WebFetch(domain:linkible.io)",
+      "WebFetch(domain:www.americangaming.org)",
+      "WebFetch(domain:cloudcannon.com)",
+      "WebFetch(domain:dailynest.github.io)",
+      "WebFetch(domain:dev.solita.fi)",
+      "WebFetch(domain:www.leaddyno.com)",
+      "WebFetch(domain:www.whalesync.com)",
+      "WebFetch(domain:pagepro.co)",
+      "WebFetch(domain:astro.build)",
+      "WebFetch(domain:developer.chrome.com)",
+      "WebFetch(domain:www.11ty.dev)",
+      "WebFetch(domain:gohugo.io)",
+      "Bash(wc:*)",
+      "Bash(powershell -Command \"Get-Content ''C:\\\\Users\\\\User\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\C--Users-User-Desktop-Random-Projects-web\\\\tasks\\\\a4c6d1c.output'' | Select-Object -Last 30\")",
+      "Bash(npm run build:*)",
+      "Bash(npm run dev:*)",
+      "Bash(gh auth status:*)",
+      "Bash(git remote add:*)",
+      "Bash(git branch:*)",
+      "Bash(git push:*)",
+      "Bash(git remote:*)",
+      "Bash(curl:*)"
+    ]
+  }
+}
