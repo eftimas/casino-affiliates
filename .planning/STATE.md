@@ -5,33 +5,34 @@
 See: .planning/PROJECT.md (updated 2026-02-03)
 
 **Core value:** Visitors find trustworthy casino bonus information and click through affiliate links
-**Current focus:** Phase 1 Complete - Ready for Phase 2
+**Current focus:** Phase 2 Content System - Schema extensions
 
 ## Current Position
 
-Phase: 1 of 5 (Foundation & Compliance) - COMPLETE
-Plan: 3 of 3 (in phase) | 3 of 11 (total)
-Status: Phase 1 complete
-Last activity: 2026-02-04 -- Completed 01-02-PLAN.md and 01-03-PLAN.md (compliance + content schemas)
+Phase: 2 of 5 (Content System)
+Plan: 1 of 2 (in phase) | 4 of 11 (total)
+Status: In progress
+Last activity: 2026-02-04 -- Completed 02-01-PLAN.md (paymentMethods schema)
 
-Progress: [███░░░░░░░░] 27% (3/11 plans)
+Progress: [████░░░░░░░] 36% (4/11 plans)
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 3
+- Total plans completed: 4
 - Average duration: ~4 min
-- Total execution time: ~12 min
+- Total execution time: ~14 min
 
 **By Phase:**
 
 | Phase | Plans Done | Plans Total | Avg/Plan |
 |-------|-----------|-------------|----------|
 | 01-foundation-compliance | 3 | 3 | ~4 min |
+| 02-content-system | 1 | 2 | ~2 min |
 
 **Recent Trend:**
-- Last 5 plans: 01-01 (4 min), 01-02 (5 min), 01-03 (5 min)
-- Trend: Stable execution
+- Last 5 plans: 01-01 (4 min), 01-02 (5 min), 01-03 (5 min), 02-01 (2 min)
+- Trend: Fast execution
 
 *Updated after each plan completion*
 
@@ -53,6 +54,8 @@ Recent decisions affecting current work:
 - [01-02] ComplianceLayout wraps GamblingWarning for future casino pages
 - [01-03] Content Collections use glob loader -- adding JSON files requires no code changes
 - [01-03] z.coerce.date() used for date fields since JSON has strings not Date objects
+- [02-01] PAYMENT_METHODS const with 13 values is the single source of truth for allowed payment methods
+- [02-01] paymentMethods requires min(1) - every casino must have at least one payment method
 
 ### Pending Todos
 
@@ -64,16 +67,21 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-02-04T16:21:00Z
-Stopped at: Completed Phase 1. All 3 plans done. Ready to plan Phase 2.
+Last session: 2026-02-04T23:23:00Z
+Stopped at: Completed 02-01-PLAN.md. Payment methods schema added.
 Resume file: None
 
 ## Phase 1 Completion Summary
 
 All Phase 1 success criteria met:
-1. Site builds and deploys to GitHub Pages via GitHub Actions ✓
-2. Affiliate disclosure banner on every page ✓
-3. 18+ warning system ready (ComplianceLayout) ✓
-4. Responsible gambling footer with helplines ✓
-5. Terms of Use and Privacy Policy pages ✓
-6. JSON content management with Zod validation ✓
+1. Site builds and deploys to GitHub Pages via GitHub Actions
+2. Affiliate disclosure banner on every page
+3. 18+ warning system ready (ComplianceLayout)
+4. Responsible gambling footer with helplines
+5. Terms of Use and Privacy Policy pages
+6. JSON content management with Zod validation
+
+## Phase 2 Progress
+
+- [x] 02-01: Payment methods schema (PAYMENT_METHODS const, paymentMethods field)
+- [ ] 02-02: Additional casino data population
