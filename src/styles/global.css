@@ -1,0 +1,28 @@
+@import 'tailwindcss';
+
+/*
+ * Color Scheme Tokens
+ * ---------------------
+ * Dark blue/green theme for Casino Reviews.
+ * All components reference these CSS custom properties for consistent theming.
+ *
+ * --color-primary:    Dark navy blue    - Page backgrounds, header/footer
+ * --color-secondary:  Deep green        - Accents, borders, secondary elements
+ * --color-accent:     Bright green      - CTAs, headings, interactive highlights
+ * --color-surface:    Lighter navy      - Cards, panels, elevated surfaces
+ * --color-text:       Off-white         - Body text, readable on dark backgrounds
+ */
+
+:root {
+  --color-primary: #1a2332;
+  --color-secondary: #0f7a5c;
+  --color-accent: #22c55e;
+  --color-surface: #243447;
+  --color-text: #e8edf2;
+}
+
+body {
+  background-color: var(--color-primary);
+  color: var(--color-text);
+  font-family: sans-serif;
+}
