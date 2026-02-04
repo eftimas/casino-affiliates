@@ -1,6 +1,22 @@
 import { defineCollection, z } from 'astro:content';
 import { glob } from 'astro/loaders';
 
+const PAYMENT_METHODS = [
+  'visa',
+  'mastercard',
+  'amex',
+  'paypal',
+  'skrill',
+  'neteller',
+  'ecopayz',
+  'bitcoin',
+  'ethereum',
+  'bank-transfer',
+  'apple-pay',
+  'google-pay',
+  'paysafecard',
+] as const;
+
 const casinos = defineCollection({
   loader: glob({ pattern: '**/*.json', base: './src/content/casinos' }),
   schema: z.object({
@@ -23,6 +39,9 @@ const casinos = defineCollection({
       'Antigua',
       'Isle of Man',
     ]),
+
+    // Payment methods
+    paymentMethods: z.array(z.enum(PAYMENT_METHODS)).min(1),
 
     // Affiliate
     affiliateUrl: z.string().url(), // Full affiliate URL with tracking params
