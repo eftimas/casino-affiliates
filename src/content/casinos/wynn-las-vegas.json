@@ -1,0 +1,13 @@
+{
+  "name": "Wynn Las Vegas",
+  "rating": 4.8,
+  "summary": "One of the most acclaimed casino resorts in Las Vegas, known for exceptional design and premium gaming.",
+  "licenseNumber": "NGCB-017890",
+  "licenseJurisdiction": "Gibraltar",
+  "paymentMethods": ["visa", "mastercard", "amex", "paypal", "skrill", "bitcoin", "ethereum", "apple-pay"],
+  "affiliateUrl": "https://placeholder-affiliate.example.com/wynn?ref=casinoreview",
+  "affiliateNetworkId": "wynn_main",
+  "ageRestriction": "21+",
+  "gamblingWarningRequired": true,
+  "lastVerified": "2026-02-04"
+}

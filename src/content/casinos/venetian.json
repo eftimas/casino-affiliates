@@ -1,0 +1,13 @@
+{
+  "name": "The Venetian",
+  "rating": 4.4,
+  "summary": "A luxury resort casino inspired by Venice, Italy, featuring elegant gaming floors and high-end amenities.",
+  "licenseNumber": "NGCB-013456",
+  "licenseJurisdiction": "Malta",
+  "paymentMethods": ["visa", "mastercard", "paypal", "skrill", "neteller", "bank-transfer"],
+  "affiliateUrl": "https://placeholder-affiliate.example.com/venetian?ref=casinoreview",
+  "affiliateNetworkId": "venetian_main",
+  "ageRestriction": "21+",
+  "gamblingWarningRequired": true,
+  "lastVerified": "2026-02-04"
+}

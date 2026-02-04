@@ -1,0 +1,13 @@
+{
+  "name": "MGM Grand",
+  "rating": 4.6,
+  "summary": "The largest hotel and casino in the United States, offering world-class entertainment and dining.",
+  "licenseNumber": "NGCB-009012",
+  "licenseJurisdiction": "Malta",
+  "paymentMethods": ["visa", "mastercard", "amex", "paypal", "bank-transfer", "apple-pay", "google-pay"],
+  "affiliateUrl": "https://placeholder-affiliate.example.com/mgm-grand?ref=casinoreview",
+  "affiliateNetworkId": "mgm_grand_main",
+  "ageRestriction": "21+",
+  "gamblingWarningRequired": true,
+  "lastVerified": "2026-02-04"
+}
