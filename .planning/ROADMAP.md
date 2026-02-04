@@ -37,12 +37,12 @@ Decimal phases appear between their surrounding integers in numeric order.
   4. Standalone Terms of Use and Privacy Policy pages exist and are linked from the site footer (LEGAL-04, LEGAL-05)
   5. A solo operator can add or update a casino or bonus by editing a JSON file, committing, and pushing -- the site rebuilds with the new data and no code changes are needed (CONTENT-01, CONTENT-02, CONTENT-03)
 
-**Plans**: TBD
+**Plans**: 3 plans
 
 Plans:
-- [ ] 01-01: Astro project setup, GitHub Actions CI/CD, base layout with dark blue/green theme, mobile-responsive grid
-- [ ] 01-02: Legal and compliance pages (Terms, Privacy, disclosure banner, 18+ warning, responsible gambling footer)
-- [ ] 01-03: JSON content management system (casino schema, bonus schema, Zod validation, git deploy workflow)
+- [ ] 01-01-PLAN.md -- Astro project setup, GitHub Actions CI/CD, base layout with dark blue/green theme, mobile-responsive grid
+- [ ] 01-02-PLAN.md -- Legal and compliance pages (Terms, Privacy, disclosure banner, 18+ warning, responsible gambling footer)
+- [ ] 01-03-PLAN.md -- JSON content management system (casino schema, bonus schema, Zod validation, git deploy workflow)
 
 ---
 
@@ -143,7 +143,7 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> 5
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Foundation & Compliance | 0/3 | Not started | - |
+| 1. Foundation & Compliance | 0/3 | Planned | - |
 | 2. Content System | 0/3 | Not started | - |
 | 3. Casino Reviews | 0/3 | Not started | - |
 | 4. Homepage & Bonuses | 0/3 | Not started | - |
