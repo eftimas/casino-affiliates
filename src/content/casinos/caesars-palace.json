@@ -1,0 +1,12 @@
+{
+  "name": "Caesars Palace",
+  "rating": 4.5,
+  "summary": "A legendary Las Vegas casino brand with extensive gaming options and premium service.",
+  "licenseNumber": "NGCB-005678",
+  "licenseJurisdiction": "Malta",
+  "affiliateUrl": "https://placeholder-affiliate.example.com/caesars?ref=casinoreview",
+  "affiliateNetworkId": "caesars_main",
+  "ageRestriction": "21+",
+  "gamblingWarningRequired": true,
+  "lastVerified": "2026-02-04"
+}

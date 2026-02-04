@@ -1,0 +1,58 @@
+---
+import { HELPLINES } from '../config/compliance';
+
+interface Props {
+  ageRestriction?: string;
+}
+
+const { ageRestriction = "18+" } = Astro.props;
+
+const helplineEntries = Object.entries(HELPLINES);
+---
+
+<section
+  role="alertdialog"
+  aria-modal="false"
+  aria-labelledby="gambling-warning-heading"
+  class="bg-red-900/30 border border-red-500 rounded-lg p-4 md:p-6 mx-4 mt-4 md:mx-8"
+>
+  <div class="flex items-start gap-3">
+    <span class="text-red-400 text-2xl" aria-hidden="true">!</span>
+    <div class="flex-1">
+      <h2
+        id="gambling-warning-heading"
+        class="text-red-400 font-semibold text-base md:text-lg mb-2"
+      >
+        Age Verification Required
+      </h2>
+      <p class="text-sm md:text-base text-gray-300 mb-4">
+        This page contains information about gambling and casino bonuses. You must be{" "}
+        <strong class="text-white">{ageRestriction}</strong> or older to view this content.
+      </p>
+
+      <h3 class="text-white font-medium text-sm md:text-base mb-2">Need Help?</h3>
+      <ul class="space-y-2">
+        {helplineEntries.map(([region, helpline]) => (
+          <li class="text-sm md:text-base">
+            <span class="text-gray-400">{region}:</span>{" "}
+            <span class="text-gray-200">{helpline.name}</span>{" "}
+            <a
+              href={`tel:${helpline.number.replace(/\s/g, '')}`}
+              class="text-green-400 hover:text-green-300 transition-colors"
+            >
+              {helpline.number}
+            </a>{" "}
+            <a
+              href={helpline.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="text-green-400 hover:text-green-300 transition-colors underline"
+            >
+              Visit Website
+            </a>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </div>
+</section>

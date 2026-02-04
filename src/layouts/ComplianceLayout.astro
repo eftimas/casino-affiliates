@@ -1,0 +1,17 @@
+---
+import BaseLayout from './BaseLayout.astro';
+import GamblingWarning from '../components/GamblingWarning.astro';
+
+interface Props {
+  title: string;
+  description?: string;
+  ageRestriction?: string;
+}
+
+const { title, description, ageRestriction = "18+" } = Astro.props;
+---
+
+<BaseLayout title={title} description={description}>
+  <GamblingWarning ageRestriction={ageRestriction} />
+  <slot />
+</BaseLayout>

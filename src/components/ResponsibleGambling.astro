@@ -1,0 +1,84 @@
+---
+import { HELPLINES } from '../config/compliance';
+
+const helplineEntries = Object.entries(HELPLINES);
+---
+
+<article class="text-gray-200">
+  <h1 class="text-white font-bold text-2xl md:text-3xl mb-6">Responsible Gambling</h1>
+
+  <section class="mb-8">
+    <h2 class="text-white font-semibold text-xl mb-3">Know Your Limits</h2>
+    <p class="mb-4">
+      Gambling should be an enjoyable form of entertainment, not a way to make money.
+      Before you start playing, set clear limits for yourself:
+    </p>
+    <ul class="list-disc list-inside space-y-2 ml-4">
+      <li><strong class="text-white">Deposit limits:</strong> Decide how much you can afford to lose and never exceed that amount.</li>
+      <li><strong class="text-white">Time limits:</strong> Set a time limit for your gambling sessions and stick to it.</li>
+      <li><strong class="text-white">Budget:</strong> Only gamble with money you can afford to lose, never with rent, bills, or essential funds.</li>
+      <li><strong class="text-white">Take breaks:</strong> Regular breaks help you stay in control and make better decisions.</li>
+    </ul>
+  </section>
+
+  <section class="mb-8">
+    <h2 class="text-white font-semibold text-xl mb-3">Signs of Problem Gambling</h2>
+    <p class="mb-4">
+      Recognizing the warning signs early can help prevent gambling from becoming a problem.
+      If you or someone you know experiences any of these signs, it may be time to seek help:
+    </p>
+    <ul class="list-disc list-inside space-y-2 ml-4">
+      <li>Spending more money or time gambling than you intended</li>
+      <li>Chasing losses by continuing to gamble to win back money</li>
+      <li>Gambling interfering with work, relationships, or daily responsibilities</li>
+      <li>Lying to family or friends about gambling habits</li>
+      <li>Feeling anxious, irritable, or restless when not gambling</li>
+    </ul>
+  </section>
+
+  <section class="mb-8">
+    <h2 class="text-white font-semibold text-xl mb-3">Get Help Now</h2>
+    <p class="mb-4">
+      If you or someone you know needs help with problem gambling, these organizations
+      provide free, confidential support:
+    </p>
+    <div class="space-y-4">
+      {helplineEntries.map(([region, helpline]) => (
+        <div class="bg-[#1e2d3d] border border-gray-600 rounded-lg p-4">
+          <h3 class="text-white font-medium mb-1">{helpline.name} ({region})</h3>
+          <p class="text-gray-300 mb-2">
+            Phone:{" "}
+            <a
+              href={`tel:${helpline.number.replace(/\s/g, '')}`}
+              class="text-green-400 hover:text-green-300 transition-colors font-medium"
+            >
+              {helpline.number}
+            </a>
+          </p>
+          <a
+            href={helpline.url}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="text-green-400 hover:text-green-300 transition-colors underline"
+          >
+            {helpline.url}
+          </a>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <section>
+    <h2 class="text-white font-semibold text-xl mb-3">Self-Exclusion</h2>
+    <p class="mb-4">
+      Most reputable casinos offer self-exclusion programs that allow you to voluntarily
+      ban yourself from gambling for a set period. This is a powerful tool if you feel
+      you need a break or are struggling to control your gambling.
+    </p>
+    <p>
+      To activate self-exclusion, visit the responsible gambling section of your casino's
+      website or contact their customer support. Many jurisdictions also offer centralized
+      self-exclusion programs that cover multiple casinos at once.
+    </p>
+  </section>
+</article>

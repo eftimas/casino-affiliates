@@ -1,0 +1,14 @@
+{
+  "casinoId": "bellagio",
+  "bonusName": "Welcome Bonus",
+  "bonusType": "welcome",
+  "bonusAmount": "100%",
+  "wageringRequirement": 35,
+  "minDeposit": 20,
+  "maxBonus": 500,
+  "expiryDays": 14,
+  "gameRestrictions": "Slots and table games",
+  "affiliateUrl": "https://placeholder-affiliate.example.com/bellagio-welcome?ref=casinoreview",
+  "termsLink": "https://placeholder-affiliate.example.com/bellagio/terms",
+  "lastVerified": "2026-02-04"
+}

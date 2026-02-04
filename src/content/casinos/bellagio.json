@@ -1,0 +1,12 @@
+{
+  "name": "Bellagio",
+  "rating": 4.7,
+  "summary": "One of the most iconic casino brands, known for luxury and world-class gaming.",
+  "licenseNumber": "NGCB-001234",
+  "licenseJurisdiction": "Malta",
+  "affiliateUrl": "https://placeholder-affiliate.example.com/bellagio?ref=casinoreview",
+  "affiliateNetworkId": "bellagio_main",
+  "ageRestriction": "21+",
+  "gamblingWarningRequired": true,
+  "lastVerified": "2026-02-04"
+}

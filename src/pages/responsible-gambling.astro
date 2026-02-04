@@ -1,0 +1,16 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ResponsibleGambling from '../components/ResponsibleGambling.astro';
+
+const title = "Responsible Gambling";
+---
+
+<BaseLayout title={title}>
+  <div class="max-w-3xl mx-auto">
+    <p class="text-gray-300 text-lg mb-8">
+      At Casino Reviews, we take responsible gambling seriously. Below you will find resources
+      and information to help you gamble safely.
+    </p>
+    <ResponsibleGambling />
+  </div>
+</BaseLayout>

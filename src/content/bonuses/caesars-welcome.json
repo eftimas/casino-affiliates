@@ -1,0 +1,14 @@
+{
+  "casinoId": "caesars-palace",
+  "bonusName": "Welcome Package",
+  "bonusType": "welcome",
+  "bonusAmount": "$1000",
+  "wageringRequirement": 30,
+  "minDeposit": 25,
+  "maxBonus": 1000,
+  "expiryDays": 21,
+  "gameRestrictions": "All games",
+  "affiliateUrl": "https://placeholder-affiliate.example.com/caesars-welcome?ref=casinoreview",
+  "termsLink": "https://placeholder-affiliate.example.com/caesars/terms",
+  "lastVerified": "2026-02-04"
+}

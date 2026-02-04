@@ -1,12 +1,85 @@
 ---
+import { HELPLINES, LEGAL_PAGES } from '../config/compliance';
+
 const currentYear = new Date().getFullYear();
+const helplineEntries = Object.entries(HELPLINES);
 ---
 
 <footer
   role="contentinfo"
-  class="text-center py-6 text-sm"
-  style="background-color: var(--color-primary); color: var(--color-text); border-top: 1px solid #2e4a6e;"
+  class="py-8 px-4"
+  style="background-color: var(--color-primary); border-top: 1px solid #2e4a6e;"
 >
-  <p class="mb-2">Legal links and resources coming soon</p>
-  <p>Copyright {currentYear} Casino Reviews. All rights reserved.</p>
+  <div class="max-w-6xl mx-auto">
+    <!-- Top Row: Resources and Helplines -->
+    <div class="flex flex-col md:flex-row md:justify-between gap-8 mb-6">
+      <!-- Resources Column -->
+      <div>
+        <h3 class="text-white font-semibold mb-3">Resources</h3>
+        <ul class="space-y-2">
+          <li>
+            <a
+              href={LEGAL_PAGES.responsibleGamblingUrl}
+              class="text-green-400 hover:text-green-300 transition-colors text-sm"
+            >
+              Responsible Gambling
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Helplines Column -->
+      <div>
+        <h3 class="text-white font-semibold mb-3">Problem Gambling Helplines</h3>
+        <ul class="space-y-2">
+          {helplineEntries.map(([region, helpline]) => (
+            <li class="text-sm">
+              <span class="text-gray-400">{region}:</span>{" "}
+              <span class="text-gray-300">{helpline.name}</span>{" "}
+              <a
+                href={`tel:${helpline.number.replace(/\s/g, '')}`}
+                class="text-green-400 hover:text-green-300 transition-colors"
+              >
+                {helpline.number}
+              </a>
+              {" | "}
+              <a
+                href={helpline.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-green-400 hover:text-green-300 transition-colors underline"
+              >
+                Website
+              </a>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </div>
+
+    <!-- Divider -->
+    <div class="border-t border-gray-600 pt-6">
+      <!-- Bottom Row: Legal Links and Copyright -->
+      <div class="flex flex-col md:flex-row md:justify-between md:items-center gap-4">
+        <nav class="text-sm" aria-label="Legal pages">
+          <a
+            href={LEGAL_PAGES.termsUrl}
+            class="text-green-400 hover:text-green-300 transition-colors"
+          >
+            Terms of Use
+          </a>
+          <span class="text-gray-500 mx-2">|</span>
+          <a
+            href={LEGAL_PAGES.privacyUrl}
+            class="text-green-400 hover:text-green-300 transition-colors"
+          >
+            Privacy Policy
+          </a>
+        </nav>
+        <p class="text-gray-400 text-sm">
+          &copy; {currentYear} Casino Reviews. All rights reserved.
+        </p>
+      </div>
+    </div>
+  </div>
 </footer>

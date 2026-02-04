@@ -12,7 +12,7 @@ This roadmap delivers a static casino affiliate website from zero to a fully fun
 
 Decimal phases appear between their surrounding integers in numeric order.
 
-- [ ] **Phase 1: Foundation & Compliance** - Astro project scaffolding, base layout, legal/compliance pages, JSON content management infrastructure
+- [x] **Phase 1: Foundation & Compliance** - Astro project scaffolding, base layout, legal/compliance pages, JSON content management infrastructure
 - [ ] **Phase 2: Content System** - Casino and bonus data structures with Zod-validated JSON collections
 - [ ] **Phase 3: Casino Reviews** - Individual casino review pages consuming content system data
 - [ ] **Phase 4: Homepage & Bonuses** - Homepage with featured casinos and bonuses comparison page
@@ -40,9 +40,9 @@ Decimal phases appear between their surrounding integers in numeric order.
 **Plans**: 3 plans
 
 Plans:
-- [ ] 01-01-PLAN.md -- Astro project setup, GitHub Actions CI/CD, base layout with dark blue/green theme, mobile-responsive grid
-- [ ] 01-02-PLAN.md -- Legal and compliance pages (Terms, Privacy, disclosure banner, 18+ warning, responsible gambling footer)
-- [ ] 01-03-PLAN.md -- JSON content management system (casino schema, bonus schema, Zod validation, git deploy workflow)
+- [x] 01-01-PLAN.md -- Astro project setup, GitHub Actions CI/CD, base layout with dark blue/green theme, mobile-responsive grid
+- [x] 01-02-PLAN.md -- Legal and compliance pages (Terms, Privacy, disclosure banner, 18+ warning, responsible gambling footer)
+- [x] 01-03-PLAN.md -- JSON content management system (casino schema, bonus schema, Zod validation, git deploy workflow)
 
 ---
 
@@ -143,7 +143,7 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> 5
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Foundation & Compliance | 0/3 | Planned | - |
+| 1. Foundation & Compliance | 3/3 | Complete | 2026-02-04 |
 | 2. Content System | 0/3 | Not started | - |
 | 3. Casino Reviews | 0/3 | Not started | - |
 | 4. Homepage & Bonuses | 0/3 | Not started | - |
