@@ -59,12 +59,11 @@ Plans:
   2. Each casino's bonus entry includes amount, type (welcome/no-deposit/free spins), wagering requirements displayed prominently, and game restriction notes (BONUS-01, BONUS-02, BONUS-04)
   3. Adding a new casino with a full bonus record to the JSON files produces no validation errors and the data is immediately available to page templates after build
 
-**Plans**: TBD
+**Plans**: 2 plans
 
 Plans:
-- [ ] 02-01: Casino data collection -- populate 5+ real casinos with ratings, licenses, payment methods in JSON
-- [ ] 02-02: Bonus data collection -- populate bonus details (amounts, wagering, restrictions) for each casino
-- [ ] 02-03: Astro collection integration -- wire JSON files into typed Astro collections with Zod schemas, verify all fields render
+- [ ] 02-01-PLAN.md -- Extend casino schema with paymentMethods enum, update existing casino JSONs, verify build
+- [ ] 02-02-PLAN.md -- Populate 3 new casinos and 4 new bonuses, build and verify complete data layer
 
 ---
 
@@ -144,7 +143,7 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> 5
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Foundation & Compliance | 3/3 | Complete | 2026-02-04 |
-| 2. Content System | 0/3 | Not started | - |
+| 2. Content System | 0/2 | Planned | - |
 | 3. Casino Reviews | 0/3 | Not started | - |
 | 4. Homepage & Bonuses | 0/3 | Not started | - |
 | 5. SEO & Polish | 0/3 | Not started | - |
