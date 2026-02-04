@@ -1,0 +1,14 @@
+{
+  "casinoId": "wynn-las-vegas",
+  "bonusName": "Wynn Premier Welcome",
+  "bonusType": "welcome",
+  "bonusAmount": "150%",
+  "wageringRequirement": 30,
+  "minDeposit": 50,
+  "maxBonus": 1500,
+  "expiryDays": 30,
+  "gameRestrictions": "Slots only",
+  "affiliateUrl": "https://placeholder-affiliate.example.com/wynn-welcome?ref=casinoreview",
+  "termsLink": "https://placeholder-affiliate.example.com/wynn/terms",
+  "lastVerified": "2026-02-04"
+}

@@ -1,0 +1,14 @@
+{
+  "casinoId": "mgm-grand",
+  "bonusName": "MGM Welcome Bonus",
+  "bonusType": "welcome",
+  "bonusAmount": "200%",
+  "wageringRequirement": 40,
+  "minDeposit": 30,
+  "maxBonus": 800,
+  "expiryDays": 14,
+  "gameRestrictions": "Slots and table games",
+  "affiliateUrl": "https://placeholder-affiliate.example.com/mgm-grand-welcome?ref=casinoreview",
+  "termsLink": "https://placeholder-affiliate.example.com/mgm-grand/terms",
+  "lastVerified": "2026-02-04"
+}

@@ -1,0 +1,14 @@
+{
+  "casinoId": "bellagio",
+  "bonusName": "Bellagio No Deposit Bonus",
+  "bonusType": "no-deposit",
+  "bonusAmount": "$50",
+  "wageringRequirement": 50,
+  "minDeposit": 0,
+  "maxBonus": 50,
+  "expiryDays": 7,
+  "gameRestrictions": "Slots only",
+  "affiliateUrl": "https://placeholder-affiliate.example.com/bellagio-no-deposit?ref=casinoreview",
+  "termsLink": "https://placeholder-affiliate.example.com/bellagio/terms",
+  "lastVerified": "2026-02-04"
+}

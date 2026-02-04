@@ -1,0 +1,14 @@
+{
+  "casinoId": "venetian",
+  "bonusName": "Venetian Welcome Package",
+  "bonusType": "welcome",
+  "bonusAmount": "$750",
+  "wageringRequirement": 25,
+  "minDeposit": 25,
+  "maxBonus": 750,
+  "expiryDays": 21,
+  "gameRestrictions": "All games except live dealer",
+  "affiliateUrl": "https://placeholder-affiliate.example.com/venetian-welcome?ref=casinoreview",
+  "termsLink": "https://placeholder-affiliate.example.com/venetian/terms",
+  "lastVerified": "2026-02-04"
+}
